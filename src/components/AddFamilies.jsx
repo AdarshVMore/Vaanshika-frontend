@@ -24,7 +24,7 @@ const AddFamilies = ({
     contact: "",
     maritalStatus: "",
   });
-  const [selectedImages, setSelectedImages] = useState(null);
+  const [selectedImages, ] = useState(null);
 
   const onDrop = useCallback((acceptedFiles) => {
     setSelectedImages(acceptedFiles[0]);
